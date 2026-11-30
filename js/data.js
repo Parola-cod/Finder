@@ -200,7 +200,7 @@ const questions = [
     {
         key:"solution",
 
-        title:"Quale soluzione utilizza attualmente il cliente?",
+        title:"Quale software utilizza per gestire le spedizioni?",
 
         options:[
 
